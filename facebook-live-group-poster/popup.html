@@ -23,20 +23,21 @@
 
     <section class="groupCard">
       <div class="row"><strong>Joined groups</strong><span id="selectedCount">0 selected</span></div>
-      <button id="importGroups" class="secondary">Import / refresh Your groups</button>
+      <button id="importGroups" class="secondary" title="Import / refresh Your groups">Import / refresh Your groups</button>
       <input id="groupSearch" type="search" placeholder="Filter groups">
-      <label class="selectAll"><input id="selectAll" type="checkbox"> Select all visible</label>
+      <label class="selectAll"><input id="selectAll" type="checkbox" title="selectAll"> Select all visible</label>
       <div id="groupList" class="groupList"><p class="hint">Import joined groups once, then choose and save the destinations.</p></div>
-      <button id="saveSelection" class="secondary">Save group selection</button>
+      <button id="saveSelection" class="secondary" title="Save group selection">Save group selection</button>
     </section>
 
     <section class="progress"><span id="counter">0 of 0 posted</span><span id="currentGroup">Ready</span></section>
     <p id="status" role="status">Add the live link, text and hashtags.</p>
-    <button id="start">Start selected-groups campaign</button>
-    <button id="stop" class="danger" disabled>Stop campaign</button>
-    <button id="openTab" class="secondary">Open Facebook campaign tab</button>
+    <button id="start" title="Start selected-groups campaign">Start selected-groups campaign</button>
+    <button id="stop" class="danger" disabled title="Stop campaign">Stop campaign</button>
+    <button id="openTab" class="secondary" title="Open Facebook campaign tab">Open Facebook campaign tab</button>
   </main>
   <footer><span id="extVersion">v1.3.0</span> · Exact saved group URLs · 3sverse.com</footer>
   <script src="popup.js"></script>
+<script src="ui_tooltips.js" defer></script>
 </body>
 </html>
