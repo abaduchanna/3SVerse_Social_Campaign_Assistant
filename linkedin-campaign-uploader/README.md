@@ -1,4 +1,4 @@
-# 3SVerse LinkedIn Campaign Uploader
+# BuzzWaggon: LinkedIn Campaign Uploader
 
 Version 1.2.0 schedules exactly one LinkedIn company-page post per campaign day. It commits the schedule date/time first, returns to the scheduled composer, and only then inserts and verifies the complete caption and hashtags before the final Schedule click. It now keeps persistent per-day status, labels earlier campaign days Skipped when starting from the middle, and continues trusted automation while its tab is unfocused. The native file chooser remains intercepted, so no Windows Explorer popup is left open.
 

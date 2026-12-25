@@ -1,6 +1,6 @@
-# 3SVerse Meta Planner Scheduler
+# BuzzWaggon: Meta Planner Scheduler
 
-This Chrome extension is the Meta Business Suite companion inside the 3SVerse Social Campaign Assistant repository.
+This Chrome extension is the Meta Business Suite companion inside the BuzzWaggon repository.
 
 Version 1.5.0 keeps per-item Pending, Running, Completed, Skipped and Failed status in local storage, labels earlier campaign days Skipped when starting from the middle, and enables trusted automation while the Meta tab is unfocused. The existing media upload paths are unchanged.
 

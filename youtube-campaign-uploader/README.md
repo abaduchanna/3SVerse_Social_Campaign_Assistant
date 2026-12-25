@@ -1,4 +1,4 @@
-# 3SVerse YouTube Campaign Uploader v1.1.0
+# BuzzWaggon: YouTube Campaign Uploader v1.1.0
 
 Schedules one day-matched video/Short per campaign day on the exact **3S Verse** YouTube channel.
 

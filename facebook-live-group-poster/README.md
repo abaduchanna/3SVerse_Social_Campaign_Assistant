@@ -1,4 +1,4 @@
-# 3SVerse Facebook Live Group Poster
+# BuzzWaggon: Facebook Live Group Poster
 
 Separate Chrome extension for posting one Facebook Live link, text and hashtags to a saved selection of groups joined by the signed-in Facebook account.
 

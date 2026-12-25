@@ -1,0 +1,39 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+    tags: ["extensions-v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run the tests
+        run: |
+          for t in tests/*.test.js */tests/*.test.js; do echo "== $t"; (cd "$(dirname "$t")/.." && node "tests/$(basename "$t")"); done
+      - name: Build the zips
+        run: |
+          mkdir dist
+          pack() { # folder, name, files to leave out
+            v=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['version'])" "$1/manifest.json")
+            (cd "$1" && zip -qr "$GITHUB_WORKSPACE/dist/BuzzWaggon_$2_v$v.zip" . -x 'dist/*' '.git/*' '.github/*' 'releases/*' '.gitignore' '*-*-*/*')
+          }
+          pack . Facebook_Group_Posting
+          pack facebook-live-group-poster Facebook_Live_Group_Poster
+          pack linkedin-campaign-uploader LinkedIn_Campaign_Uploader
+          pack meta-planner-scheduler Meta_Planner_Scheduler
+          pack youtube-campaign-uploader YouTube_Campaign_Uploader
+          for z in dist/*.zip; do echo "== $z"; unzip -l "$z" | awk '{print $4}'; done
+      - name: Publish the release
+        if: startsWith(github.ref, 'refs/tags/extensions-v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/*.zip --latest --title "BuzzWaggon ${GITHUB_REF_NAME#extensions-v}" --notes "3SVerse Social Campaign Assistant is now called **BuzzWaggon**. The five extensions work as before.
+
+          To update, put the new files in the folder you loaded in Chrome and press Reload in chrome://extensions. Progress and linked files stay when the folder stays the same; a different folder starts empty."

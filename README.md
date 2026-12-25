@@ -1,4 +1,6 @@
-# 3SVerse Social Campaign Assistant
+# BuzzWaggon
+
+Formerly 3SVerse Social Campaign Assistant.
 
 Five local-first Chrome extensions in one repository that publish the same campaign everywhere 3SVerse posts: Facebook groups, Facebook Live destinations, the Facebook Page + Instagram (Meta Business Suite), the LinkedIn company page, and the 3SVerse YouTube channel. Nothing leaves the machine except what Facebook, LinkedIn, Meta, and YouTube themselves publish — no 3SVerse server ever sees credentials, captions, or media.
 
